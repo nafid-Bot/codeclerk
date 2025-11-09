@@ -1,0 +1,13 @@
+# Exclude WordPress plugin from language statistics
+# This is vendor/third-party code, not part of the main project
+codeclerk-backend/plugin/** linguist-vendored
+
+# Mark Python files as the main language
+*.py linguist-language=Python
+
+# Mark TypeScript/JavaScript files
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+
