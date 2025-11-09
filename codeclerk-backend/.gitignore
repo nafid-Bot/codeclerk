@@ -1,0 +1,15 @@
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.env.local
+.env.*.local
+.DS_Store
+formatted_for_pinecone.json
+venv/
+env/
+ENV/
+.venv
+*.log
